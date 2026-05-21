@@ -5,25 +5,24 @@
 ║  Instalar dependências:                                      ║
 ║    pip install speechrecognition pyaudio pyttsx3             ║
 ║    pip install customtkinter groq edge-tts pygame            ║
-║    pip install google-generativeai pillow                    ║
+║    pip install pillow                                        ║
 ║    pip install selenium webdriver-manager                    ║
 ║                                                              ║
 ║  No Windows, se pyaudio falhar:                              ║
 ║    pip install pipwin && pipwin install pyaudio              ║
 ║                                                              ║
 ║  API Groq  GRATUITA em: https://console.groq.com             ║
-║  API Gemini GRATUITA em: https://aistudio.google.com         ║
 ╚══════════════════════════════════════════════════════════════╝
 """
 
-from dependencies import checar_e_avisar
-from app import App
+import sys
+from pathlib import Path
 
+SRC_DIR = Path(__file__).resolve().parent / "src"
+if str(SRC_DIR) not in sys.path:
+    sys.path.insert(0, str(SRC_DIR))
 
-def main():
-    checar_e_avisar()
-    app = App()
-    app.run()
+from jarvis.main import main
 
 
 if __name__ == "__main__":

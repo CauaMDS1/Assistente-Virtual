@@ -1,26 +1,29 @@
 # Obrigatórias
-speechrecognition
-pyttsx3
+speechrecognition>=3.10
+pyttsx3>=2.90
 
-# Interface gráfica melhorada (opcional mas recomendado)
-customtkinter
+# Interface gráfica melhorada
+customtkinter>=5.2
 
 # Síntese de voz de alta qualidade
-edge-tts
-pygame
+edge-tts>=6.1
+pygame>=2.5
 
 # IA — conversa e visão de tela
-groq
+groq>=0.9
 
 # Captura de tela para análise visual
-pillow
+pillow>=10.0
 
-# Reconhecimento de áudio (backend do SpeechRecognition)
-pyaudio
+# Reconhecimento de áudio no Windows
+pyaudio>=0.2.14
 
 # Controle do navegador Chrome
-selenium
-webdriver-manager
+selenium>=4.20
+webdriver-manager>=4.0
 
-# Screenshots (opcional)
-pyautogui
+# Screenshots
+pyautogui>=0.9
+
+# Armazenamento seguro da API key
+keyring>=25.0
